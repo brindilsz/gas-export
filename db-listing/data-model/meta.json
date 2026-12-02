@@ -1,0 +1,20 @@
+{
+  "spreadsheet_id": "13Sh_f1j4M37Uoe9DPzKXbncI3cVdPgR05RyQGFYFGwU",
+  "title": "DATABASE LISTING NARALA PRIME",
+  "timezone": "Asia/Jakarta",
+  "version": null,
+  "sheets": [
+    {
+      "name": "Data Listing",
+      "gid": 0,
+      "rows": 998,
+      "cols": 47
+    },
+    {
+      "name": "MASTER AGEN",
+      "gid": 144624676,
+      "rows": 1000,
+      "cols": 26
+    }
+  ]
+}
