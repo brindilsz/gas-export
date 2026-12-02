@@ -1,0 +1,44 @@
+{
+  "Data Listing": {
+    "header": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      3630882814.25,
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "DATA LISTING PAK SYAHRAINI"
+    ],
+    "rows": 101
+  },
+  "MASTER AGEN": {
+    "header": [
+      "NAMA MARKETING",
+      "EMAIL AGEN",
+      "HAK AKSES",
+      "STATUS",
+      "NO WA AGEN",
+      "EMAIL ADMIN",
+      "HAK AKSES",
+      "STATUS"
+    ],
+    "rows": 11
+  }
+}
