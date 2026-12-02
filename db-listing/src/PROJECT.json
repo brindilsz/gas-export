@@ -1,0 +1,20 @@
+{
+  "files": [
+    {
+      "type": "JSON",
+      "name": "appsscript.json",
+      "lines": 12
+    },
+    {
+      "type": "SERVER_JS",
+      "name": "Code.gs",
+      "lines": 26
+    },
+    {
+      "type": "HTML",
+      "name": "Index.html",
+      "lines": 52
+    }
+  ],
+  "script_id": "1LWvyIdSaqthXDI9JrQXhaTUBMUS2gJDVW8U3ihuFF-XmymaczNVvcDAq"
+}
